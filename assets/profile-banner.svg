@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
+<title id="title">Muhammad Usman — Full-Stack Developer</title>
+<desc id="desc">Navy and teal developer portfolio banner. React, Next.js, MERN, Power Automate and SharePoint. Open to remote roles and freelance projects.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101F37"/><stop offset="1" stop-color="#071321"/></linearGradient>
+<linearGradient id="accent" x1="0" x2="1"><stop stop-color="#38BDF8"/><stop offset="1" stop-color="#2DD4BF"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#29415A" stroke-width="1" fill="none" opacity=".25"/></pattern>
+</defs>
+<rect x="1" y="1" width="1118" height="318" rx="22" fill="url(#bg)" stroke="#29415A"/>
+<rect x="1" y="1" width="1118" height="318" rx="22" fill="url(#grid)"/>
+<rect x="28" y="26" width="6" height="268" rx="3" fill="url(#accent)"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="58" y="58" font-size="15" font-weight="700" letter-spacing="3" fill="#67E8F9">SOFTWARE ENGINEERING / PORTFOLIO</text>
+<text x="56" y="120" font-size="56" font-weight="750" fill="#F4F8FC">Muhammad Usman</text>
+<text x="58" y="163" font-size="29" font-weight="500" fill="#B5D3E7">Full-Stack Developer</text>
+<text x="58" y="211" font-size="19" font-weight="500" fill="#89B8CB">React · Next.js · MERN · Microsoft Power Platform</text>
+<rect x="57" y="245" width="485" height="39" rx="19.5" fill="#102F38" stroke="#326B72"/>
+<circle cx="78" cy="264.5" r="5" fill="#2DD4BF"/>
+<text x="92" y="270" font-size="16" font-weight="650" fill="#C4FBEE">Open to remote roles &amp; freelance projects</text>
+</g>
+<g fill="none" stroke="#3C798A" stroke-width="2">
+<path d="M782 102H822Q842 102 842 122V150"/>
+<path d="M1008 102H968Q948 102 948 122V150"/>
+<path d="M842 178V203Q842 222 823 222H782"/>
+<path d="M948 178V203Q948 222 967 222H1008"/>
+<path d="M876 164H913" stroke="#62D6CD" stroke-dasharray="4 6"/>
+</g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing=".9" text-anchor="middle">
+<rect x="670" y="77" width="112" height="50" rx="12" fill="#182E47" stroke="#365C72"/><text x="726" y="108" fill="#D6E8F2">FRONTEND</text>
+<rect x="1008" y="77" width="80" height="50" rx="12" fill="#182E47" stroke="#365C72"/><text x="1048" y="108" fill="#D6E8F2">APIs</text>
+<rect x="810" y="139" width="170" height="50" rx="12" fill="#153C43" stroke="#44BDB5"/><text x="895" y="170" fill="#CAFFF0">BUILD SYSTEMS</text>
+<rect x="670" y="197" width="112" height="50" rx="12" fill="#182E47" stroke="#365C72"/><text x="726" y="228" fill="#D6E8F2">DATABASE</text>
+<rect x="1008" y="197" width="80" height="50" rx="12" fill="#182E47" stroke="#365C72"/><text x="1048" y="228" font-size="10.5" fill="#D6E8F2">WORKFLOW</text>
+</g>
+<g fill="#2DD4BF"><circle cx="782" cy="102" r="3"/><circle cx="1008" cy="102" r="3"/><circle cx="782" cy="222" r="3"/><circle cx="1008" cy="222" r="3"/></g>
+</svg>
